@@ -33,3 +33,4 @@ http://localhost:5000/.well-known/ai-plugin.json
 - “Create test for searching iPhone 15”
 
 GPT will call the MCP server to execute or create tests dynamically.
+# amazon-playwright-pytest-mcp
